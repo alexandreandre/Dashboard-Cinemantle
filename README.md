@@ -101,13 +101,12 @@ Ouvrir [http://localhost:3000](http://localhost:3000).
 
 | Route | Usage |
 |-------|--------|
-| `GET /api/metrics`, `GET /api/metrics/series` | Instantané / séries temporelles |
-| `GET /api/logs/recent`, `GET /api/logs/stream` | Logs récents / flux SSE |
-| `GET /api/services`, `GET /api/revisions`, `GET /api/revisions/compare` | Cloud Run |
-| `GET /api/heatmap` | Agrégat heatmap |
-| `GET /api/geo` | Géolocalisation des IP (logs) |
-| `GET /api/export/csv` | Export CSV 24 h |
-| `GET /api/traffic-engagement` | Agrégats trafic / engagement (cache serveur) |
+| `GET /api/today/live`, `GET /api/today/attempts`, `GET /api/today/first-guesses` | Cockpit **Today** (mock + merge optionnel Redis `ccc:today:online_players`, `ccc:today:attempts_total`) |
+| `GET /api/insights?page=today` | Bannières insights (mock V1) |
+| `GET /api/system/metrics`, `GET /api/system/metrics/series` | Instantané / séries temporelles |
+| `GET /api/system/logs/recent`, `GET /api/system/logs/stream` | Logs récents / flux SSE |
+| `GET /api/system/services`, `GET /api/system/revisions`, `GET /api/system/revisions/compare` | Cloud Run |
+| `GET /api/system/export/csv` | Export CSV 24 h |
 
 ## Scripts npm
 
