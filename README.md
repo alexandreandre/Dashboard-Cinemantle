@@ -103,6 +103,7 @@ Ouvrir [http://localhost:3000](http://localhost:3000).
 |-------|--------|
 | `GET /api/today/live`, `GET /api/today/attempts`, `GET /api/today/first-guesses` | Cockpit **Today** (mock + merge optionnel Redis `ccc:today:online_players`, `ccc:today:attempts_total`) |
 | `GET /api/insights?page=today` | Bannières insights (mock V1) |
+| `GET /api/players/overview`, `…/retention`, `…/streaks`, `…/funnel`, `…/segments` | Section **Joueurs** (données mock ; prêt branchement Drizzle / PostHog) |
 | `GET /api/system/metrics`, `GET /api/system/metrics/series` | Instantané / séries temporelles |
 | `GET /api/system/logs/recent`, `GET /api/system/logs/stream` | Logs récents / flux SSE |
 | `GET /api/system/services`, `GET /api/system/revisions`, `GET /api/system/revisions/compare` | Cloud Run |
