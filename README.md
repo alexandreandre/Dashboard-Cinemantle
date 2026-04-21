@@ -96,6 +96,7 @@ Ouvrir [http://localhost:3000](http://localhost:3000).
 - **Géo** — origines des requêtes (serveur → **ip-api.com**, carte **react-simple-maps**)
 - **Incidents** — signaux côté client (pics 5xx, latence, instances à 0) + fiche latérale
 - **Réglages** — service, région, polling, thème (**next-themes**), layout compact, export **CSV** 24 h
+- **Puzzles** — heatmap difficulté année en cours, **archive** par année, **fiche** par date, **candidats** (mock + APIs internes, rafraîchissement SWR)
 
 ## API internes (aperçu)
 
@@ -104,6 +105,7 @@ Ouvrir [http://localhost:3000](http://localhost:3000).
 | `GET /api/today/live`, `GET /api/today/attempts`, `GET /api/today/first-guesses` | Cockpit **Today** (mock + merge optionnel Redis `ccc:today:online_players`, `ccc:today:attempts_total`) |
 | `GET /api/insights?page=today` | Bannières insights (mock V1) |
 | `GET /api/players/overview`, `…/retention`, `…/streaks`, `…/funnel`, `…/segments` | Section **Joueurs** (données mock ; prêt branchement Drizzle / PostHog) |
+| `GET /api/puzzles/list?year=`, `GET /api/puzzles/heatmap-year?year=`, `GET /api/puzzles/candidates`, `GET /api/puzzles/[date]` | Section **Puzzles** (liste / heatmap / file candidats / fiche jour, mock) |
 | `GET /api/system/metrics`, `GET /api/system/metrics/series` | Instantané / séries temporelles |
 | `GET /api/system/logs/recent`, `GET /api/system/logs/stream` | Logs récents / flux SSE |
 | `GET /api/system/services`, `GET /api/system/revisions`, `GET /api/system/revisions/compare` | Cloud Run |
